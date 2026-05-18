@@ -2,9 +2,7 @@ import React from 'react';
 import Book from './ui/Book';
 import { books } from '../data';
 
-const Featured = () => {
-    console.log(books);
-    console.log(books.filter(book => book.rating === 5).slice(0, 4));
+const Featured = () => {    
     return (
         <section id="features">
            <div className="container">
